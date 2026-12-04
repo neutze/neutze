@@ -1,0 +1,92 @@
+{
+  "P1": {
+    "name": "The lead stepping up",
+    "who": "senior engineer or tech lead, first team",
+    "comes_for": "how to make and defend a call, reviews, specs, saying no with a reason",
+    "primary": true
+  },
+  "P2": {
+    "name": "The new manager",
+    "who": "first one or two years",
+    "comes_for": "capacity talks, postmortems that change policy, hiring, levelling, an inherited team",
+    "primary": true
+  },
+  "P3": {
+    "name": "The builder with agents",
+    "who": "",
+    "comes_for": "copyable setups: specs, gates, merge queues, memory, second-model reviews",
+    "primary": false
+  },
+  "P4": {
+    "name": "The candidate",
+    "who": "",
+    "comes_for": "what a round grades at each level; a CV as a render of facts",
+    "primary": false
+  },
+  "P5": {
+    "name": "The peer leader",
+    "who": "senior EM, director, head of engineering",
+    "comes_for": "leverage beyond the reporting line, platform functions, reliability as a negotiation, rules for AI in a team",
+    "primary": true
+  },
+  "P6": {
+    "name": "The hiring manager",
+    "who": "at a big-tech or enterprise company, a scale-up, a Mittelstand company or an early-stage team",
+    "comes_for": "judgment and ownership in five minutes",
+    "primary": false
+  },
+  "P7": {
+    "name": "The recruiter",
+    "who": "",
+    "comes_for": "level, domain, arc, fast",
+    "primary": false
+  },
+  "P8": {
+    "name": "The product or design partner",
+    "who": "product manager, design lead working beside engineering",
+    "comes_for": "how a decision is written down so engineers and agents build the same thing; specs as a shared language; what stays human when building gets cheap",
+    "primary": false
+  },
+  "P9": {
+    "name": "The founder or CTO",
+    "who": "an early or AI-native team",
+    "comes_for": "how a small team runs on specs, gates and a queue, what that costs in people and time, and which manager habits carry over to agents",
+    "primary": false
+  },
+  "P10": {
+    "name": "The technical peer",
+    "who": "staff or principal engineer, architect, platform or developer-experience engineer",
+    "comes_for": "a design decision with its mechanism: CI, pipelines, reliability, data safety, with agents or without",
+    "primary": false
+  },
+  "P11": {
+    "name": "The self-hoster",
+    "who": "runs their own server, home lab or local models",
+    "comes_for": "a working setup at home: what runs where, backups, updates, local models on documents and photos",
+    "primary": false
+  },
+  "P12": {
+    "name": "The engineer growing a level",
+    "who": "early or mid career, no team yet",
+    "comes_for": "how a manager reads reviews, levelling, feedback and scope",
+    "primary": false
+  },
+  "P13": {
+    "name": "The professional working with AI without code",
+    "who": "a manager, writer or analyst",
+    "comes_for": "prompt notebooks, a second model as a reviewer, how a model tests a draft or a decision",
+    "primary": false
+  },
+  "P14": {
+    "name": "The referrer",
+    "who": "a former colleague or a contact in his network",
+    "comes_for": "what he works on and how he thinks now",
+    "primary": false
+  },
+  "P15": {
+    "name": "The curator or host",
+    "who": "a newsletter editor, a meetup or conference organiser, a podcast host",
+    "comes_for": "a thesis that travels, from an author who can talk about it",
+    "primary": false
+  }
+}
